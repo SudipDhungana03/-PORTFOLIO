@@ -1,0 +1,33 @@
+.skills {
+  margin-bottom: 20px;
+}
+.skills > p {
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+.skill_bg_box {
+  background-color: #f2f3f7;
+  border-radius: 8px;
+}
+.skill_percent_box {
+  height: 6px;
+  background: #2c98f0;
+  border-radius: 6px;
+  position: relative;
+}
+.skill_percent_box > span {
+  position: absolute;
+  top: -22px;
+  right: 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-family: "Quicksand", sans-serif;
+}
+@media screen and (min-width: 760px) {
+  .all-skills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}

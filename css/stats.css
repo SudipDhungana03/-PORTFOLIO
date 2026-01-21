@@ -1,0 +1,28 @@
+.stats_container {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.stat_box {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #eee;
+}
+.stat_box h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #2c98f0;
+}
+.stat_box p {
+    font-family: "Quicksand", sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+@media screen and (min-width: 760px) {
+    .stats_container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

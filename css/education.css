@@ -1,0 +1,23 @@
+.education_container {
+    margin-top: 40px;
+}
+.education_item {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-left: 3px solid #2c98f0;
+    background: #f8f9fa;
+}
+.education_item h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.education_item p {
+    font-family: "Quicksand", sans-serif;
+    color: #666;
+}
+.education_item i {
+    margin-right: 10px;
+    color: #2c98f0;
+}

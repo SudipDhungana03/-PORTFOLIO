@@ -1,0 +1,98 @@
+.contact_container {
+    margin-top: 40px;
+}
+.contact_info {
+    margin-bottom: 40px;
+}
+.contact_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #eee;
+}
+.contact_item i {
+    font-size: 20px;
+    color: #2c98f0;
+    margin-top: 5px;
+}
+.contact_item h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.contact_item p {
+    font-family: "Quicksand", sans-serif;
+    color: #666;
+}
+.follow_me {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #eee;
+}
+.follow_me h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.social_icons {
+    display: flex;
+    gap: 10px;
+}
+.social_icons a {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+.contact_form {
+    margin-top: 40px;
+}
+.form_group {
+    margin-bottom: 20px;
+}
+.form_group input,
+.form_group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-family: "Quicksand", sans-serif;
+    font-size: 14px;
+}
+.submit_btn {
+    padding: 12px 30px;
+    background: #2c98f0;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-size: 14px;
+    color: #666;
+}
+@media screen and (min-width: 760px) {
+    .contact_container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    .contact_info {
+        margin-bottom: 0;
+    }
+}
